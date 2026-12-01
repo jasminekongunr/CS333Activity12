@@ -23,14 +23,14 @@ class Player():
         if self.turn in odd:
             print("Player 1, it is your turn.")
             self.playerInput("X")
-            turn += 1
+            self.turn += 1
             return True
 
         even = [2, 4, 6, 8]
         if self.turn in even:
             print("Player 2, it is your turn.")
             self.playerInput("O")
-            turn += 1
+            self.turn += 1
             return True
 
         return False
