@@ -3,7 +3,9 @@
 # Activity 4
 
 import unittest
+
 from player import Player
+
 
 class PlayerTest(unittest.TestCase):
     def test_playerInput(self):
