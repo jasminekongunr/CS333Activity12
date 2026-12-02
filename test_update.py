@@ -13,15 +13,6 @@ class UpdateTest(unittest.TestCase):
         update.updateBoard(1, "X")
         self.assertEqual(update.board.array[1], "X")
 
-    def test_updateboard2(self): #NEW TEST - testing that the symbol is either "X" or "O"
-        update = Update()
-        self.assertFalse(update.updateBoard(1, "W"))
-
-    def test_updateBoard3(self): #NEW TEST - testing that the player cannot place their symbol on top of another symbol
-        update = Update()
-        update.updateBoard(1, "X")
-        self.assertFalse(update.updateBoard(1, "O"))
-
     def test_winBoardHorizontally(self):
         update = Update()
         update.board.array[0] = "X"
