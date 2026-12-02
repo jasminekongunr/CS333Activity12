@@ -3,7 +3,7 @@
 # Activity 4
 
 
-class Board():
+class Board:
     def __init__(self):
         self.array = [1,2,3,4,5,6,7,8,9]
     
