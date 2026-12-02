@@ -13,7 +13,7 @@ class Update:
     
     def updateBoard(self, number, symbol):
         if 1 <= number <= 9:
-            self.board.array[number] = symbol
+            self.board.array[number -1] = symbol
             return True 
         return False
 
