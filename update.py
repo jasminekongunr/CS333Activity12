@@ -5,6 +5,7 @@
 from board import Board
 from player import Player
 
+
 class Update:
     def __init__(self):
         self.board = Board()
