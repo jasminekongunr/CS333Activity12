@@ -4,7 +4,7 @@
 
 from board import Board
 
-class Player():
+class Player:
     def __init__(self):
         self.symbol = ""
         self.input = ""
