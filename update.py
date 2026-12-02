@@ -33,7 +33,5 @@ class Update:
         # checking diagonal wins
         if self.board.array[0] == self.board.array[4] == self.board.array[8]:
             return True
-        if self.board.array[2] == self.board.array[4] == self.board.array[6]:
-            return True
-        return False
+        return self.board.array[2] == self.board.array[4] == self.board.array[6]
 
