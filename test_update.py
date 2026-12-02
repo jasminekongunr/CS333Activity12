@@ -3,7 +3,9 @@
 # Activity 4
 
 import unittest
+
 from update import Update
+
 
 class UpdateTest(unittest.TestCase):
     def test_updateBoard(self):
