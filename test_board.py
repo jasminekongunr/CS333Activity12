@@ -3,7 +3,9 @@
 # Activity 4
 
 import unittest
+
 from board import Board
+
 
 class BoardTest(unittest.TestCase):
     def test_3x3Board(self):
